@@ -1,0 +1,21 @@
+body {
+    display: flex;
+    border: 8px solid black;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: gray;
+}
+
+.box {
+    display: flex;
+    flex-shrink: 1;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    font-size: 40pt;
+    border: 1px white solid;
+}
